@@ -1,0 +1,7 @@
+$spaces:16px, 24px, 45px, 64px;
+
+@for $i from 1 through length($spaces){
+    .p-#i{
+        padding: nth($sapces,$i);
+    }
+}
